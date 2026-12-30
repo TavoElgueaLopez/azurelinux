@@ -55,3 +55,5 @@ require (
 	golang.org/x/sync v0.12.0 // indirect
 	golang.org/x/text v0.23.0 // indirect
 )
+
+replace golang.org/x/crypto v0.36.0 => patch.socket.dev/gopatch/2943e90e-0dff-44d4-a693-e5344f76a3f2 v0.36.0-socketpatch.1
